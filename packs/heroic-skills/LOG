@@ -1,5 +1,5 @@
-2026/01/15-13:38:05.177 ff50 Recovering log #397
-2026/01/15-13:38:05.177 ff50 Level-0 table #399: started
-2026/01/15-13:38:05.180 ff50 Level-0 table #399: 279 bytes OK
-2026/01/15-13:38:05.187 ff50 Delete type=0 #397
-2026/01/15-13:38:05.188 ff50 Delete type=3 #396
+2026/02/26-02:28:36.627 3f34 Recovering log #669
+2026/02/26-02:28:36.627 3f34 Level-0 table #671: started
+2026/02/26-02:28:36.631 3f34 Level-0 table #671: 34189 bytes OK
+2026/02/26-02:28:36.638 3f34 Delete type=0 #669
+2026/02/26-02:28:36.638 3f34 Delete type=3 #668

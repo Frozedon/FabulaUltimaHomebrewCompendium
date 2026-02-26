@@ -1,5 +1,4 @@
 {
-	"name": "frozedon-fabula-homebrew-compendium",
 	"id": "frozedon-fabula-homebrew-compendium",
 	"title": "Frozedon's Fabula Homebrew Compendium",
     "authors": [
@@ -64,18 +63,6 @@
 			"ASSISTANT": "OWNER"
 		  },
 		  "flags": {}
-		},
-		{
-			"label": "Effects",
-			"type": "Item",
-			"name": "effects",
-			"path": "packs/effects",
-			"system": "projectfu",
-			"ownership": {
-				"PLAYER": "OBSERVER",
-				"ASSISTANT": "OWNER"
-			},
-			"flags": {}
 		}
 	],
 	"packFolders": [
@@ -86,14 +73,8 @@
 				{
 					"name": "Character Creation",
 					"sorting": "m",
-					"color": "#2e8f28",
+					"color": "#276625",
 					"packs": ["classes", "class-skills", "heroic-skills", "heroic-style-skills"]
-				},
-				{
-					"name": "Technical",
-					"sorting": "m",
-					"color": "#bd8e0f",
-					"packs": ["effects"]
 				}
 			]
 		}
